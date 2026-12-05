@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "phirise-business": {
+      "type": "http",
+      "url": "https://phirise.com/mcp/business",
+      "oauth": {
+        "scopes": "operating_snapshot:read document_drafts:submit goal_plan_drafts:submit operating_drafts:read_status"
+      }
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "phirise-business",
+  "displayName": "Phirise",
+  "version": "0.2.1",
+  "description": "Read a founder-approved Business operating snapshot and prepare private document and Goal Plan drafts for the owner to review in Phirise, with operating review, goal risk check, and advisor brief skills.",
+  "author": {
+    "name": "Phirise",
+    "url": "https://phirise.com"
+  },
+  "homepage": "https://phirise.com",
+  "repository": "https://github.com/Phirise-ai/phirise-claude-plugin",
+  "icon": "./assets/logo-black-on-white.svg",
+  "documentationUrl": "https://phirise.com/developers",
+  "supportUrl": "https://phirise.com/contact",
+  "privacyPolicyUrl": "https://phirise.com/privacy",
+  "termsOfServiceUrl": "https://phirise.com/terms",
+  "license": "MIT",
+  "keywords": ["phirise", "business", "mcp", "operating-snapshot", "owner-approval"],
+  "defaultEnabled": false,
+  "mcpServers": "./.mcp.json"
+}
