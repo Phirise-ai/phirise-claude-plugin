@@ -2,70 +2,47 @@
 
 ![Phirise](assets/logo-black-on-white.svg)
 
-Phirise connects Claude to your Business in [Phirise](https://phirise.com). Claude can
-read one founder-approved operating snapshot and prepare private documents and Goal Plans that you
-approve inside Phirise. Sending stores a private proposal for review. Saved Business documents
-and Goal Plans change only after the Business owner approves them there.
+Phirise helps founders review progress and decide what to do next. Claude reads a snapshot of
+the Business you authorize in [Phirise](https://phirise.com) and can prepare private drafts
+for the Business owner to review.
 
 ## What you can ask
 
-- Where the Business stands, what needs attention this week, and the one next step
-  (`operating-review`).
-- Which goals are at risk, off track, overdue for review, or missing evidence (`goal-risk-check`).
-- A short brief for an advisor, mentor, investor, or board member, for you to review before
-  sharing (`advisor-brief`).
-- A private document, or a plan for an existing Goal. Claude shows you the exact draft and asks
-  before sending it. Sending creates a private proposal in Phirise. Only the Business owner can
-  approve it: an approved document is saved in Library, and an approved plan replaces that Goal's
-  saved Goal Plan.
+- “What needs my attention this week, and what should I do first?”
+- “Which goals are at risk, overdue for review, or missing evidence?”
+- “Draft a short progress brief I can review before sharing with my advisor.”
+- “Prepare a plan for an existing Goal and show me the draft.”
 
-## Connect
+## How access works
 
-This package is designed for hosted Claude (web, Desktop, and mobile) and Cowork. Installation
-of this distribution candidate and acceptance in each listed app are still pending. Claude Code
-is not supported yet.
+Phirise is designed for Claude on the web, desktop, and mobile, and for Cowork.
+Claude Code is currently unsupported.
 
-1. Install the plugin, open its **Connectors** tab, and connect Phirise.
-2. Sign in to Phirise, choose one Business, and approve access.
+The connection uses Phirise sign-in and requires your approval for one Business.
+Access lasts 30 days. You can revoke it at any time in Phirise under
+**Account → Profile & security → Connected agents**. Revocation stops future access.
+Information already shared with Claude remains subject to Claude’s retention policies.
 
-Server URL: https://phirise.com/mcp/business
+## What Claude can see and send
 
-Access covers that one Business, lasts 30 days, and can be revoked at any time in Phirise under
-**Account → Profile & security → Connected agents**. Revoking stops future access but cannot
-retract what was already shared with Claude; Claude's retention policies apply to it.
+The snapshot includes the Business profile, active goals, their indicators, items that need
+attention, and information about how recent the data is. It excludes raw financial and
+bank-account data, People data, files, and conversations.
 
-## Permissions
+Claude shows you the exact document or Goal Plan draft and asks before sending it to Phirise.
+Phirise stores each submission as a private proposal. Claude can check its review status
+without retrieving the draft content.
 
-- Read a bounded operating snapshot: the Business profile, active goals and their indicators,
-  attention items, and freshness.
-- Send private document drafts and Goal Plan drafts for review, and check their review status
-  without returning draft content.
-
-Claude cannot approve drafts, create Goals, publish, run or schedule work, send anything outside
-Phirise, or charge credits. The snapshot excludes raw financial and bank-account data, People data,
-files, and conversations.
+Only the Business owner can approve a proposal in Phirise. Approval saves a document in
+Library or replaces the saved plan for an existing Goal. Claude cannot approve proposals,
+create Goals, publish, schedule or carry out work, send anything outside Phirise, or
+charge credits.
 
 ## Support
 
-- Documentation: https://phirise.com/developers
-- Support: https://phirise.com/contact
-- Privacy: https://phirise.com/privacy
-- Terms: https://phirise.com/terms
+- [Documentation](https://phirise.com/developers)
+- [Support](https://phirise.com/contact)
+- [Privacy](https://phirise.com/privacy)
+- [Terms](https://phirise.com/terms)
 
-Licensed under the MIT License (see `LICENSE`).
-
-## Distribution
-
-This repository contains the plugin package, with `.claude-plugin/plugin.json` at its root.
-The display name is **Phirise**. The technical plugin and connector identifier remains
-`phirise-business` so existing references keep working. The icon has an opaque white background
-and a black Phi symbol for contrast in both light and dark themes.
-
-Version `0.2.1` is a distribution candidate. It remains disabled by default until directory
-acceptance and publication. This repository is not an approved directory listing. Once the
-plugin is listed, install it from Claude's directory and connect it as described above.
-
-The package contains only its manifest, remote MCP configuration, three skills, documentation,
-license and icon. It includes no credentials, local commands, executable hooks or installation
-scripts. Claude Code support is not claimed: its direct OAuth identity requires separate
-acceptance from the hosted Claude connection.
+Licensed under the MIT License.
